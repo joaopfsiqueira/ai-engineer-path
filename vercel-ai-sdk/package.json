@@ -1,0 +1,10 @@
+{
+    "type": "module",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "@ai-sdk/openai": "^2.0.23",
+        "ai": "^5.0.29"
+    }
+}
